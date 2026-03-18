@@ -1,0 +1,165 @@
+{
+  "nodes": {
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "fmod-lagrange-l1": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/lagrange/l1.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/lagrange/l1.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-lagrange-l2": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/lagrange/l2.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/lagrange/l2.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-lagrange-l3": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/lagrange/l3.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/lagrange/l3.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-lagrange-l4": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/lagrange/l4.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/lagrange/l4.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-lagrange-l5": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/lagrange/l5.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/lagrange/l5.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-planet": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/planet.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/planet.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-satellite": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/satellite.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/satellite.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-station": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/station.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/station.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "fmod-vessel": {
+      "flake": false,
+      "locked": {
+        "path": "flake-modules/vessel.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "flake-modules/vessel.nix",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "fmod-lagrange-l1": "fmod-lagrange-l1",
+        "fmod-lagrange-l2": "fmod-lagrange-l2",
+        "fmod-lagrange-l3": "fmod-lagrange-l3",
+        "fmod-lagrange-l4": "fmod-lagrange-l4",
+        "fmod-lagrange-l5": "fmod-lagrange-l5",
+        "fmod-planet": "fmod-planet",
+        "fmod-satellite": "fmod-satellite",
+        "fmod-station": "fmod-station",
+        "fmod-vessel": "fmod-vessel",
+        "nixpkgs-lib": [
+          "flake-parts",
+          "nixpkgs-lib"
+        ]
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
